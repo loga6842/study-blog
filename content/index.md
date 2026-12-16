@@ -1,7 +1,30 @@
 ---
-title: Welcome to Quartz
+title: loga網工班學習筆記
 date: 2026-12-16
+description: 我在網工班從零開始學雲端與網路的學習筆記：上課重點、實作紀錄、踩過的坑，以及自己的理解。
+tags:
+  - 首頁
+publish: true
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+歡迎來到我的學習筆記。這裡記錄我在網工班從零開始學雲端與網路的過程：上課重點、實作紀錄、踩過的坑，以及自己的理解。
+
+## 從這裡開始
+
+- [[關於我]]：我是誰、現在在準備什麼
+- [[我的學習部落格會怎麼運作]]：這個部落格怎麼從 Obsidian 自動上線
+
+## 最新文章
+
+- [[三站筆記|推上去之後的三站]]
+- [[SAA和ACE差在哪|SAA 和 ACE 差在哪：我的讀後筆記]]
+- [[我的學習部落格會怎麼運作]]
+
+## 用標籤找文章
+
+- [學習筆記](tags/學習筆記)
+- [雲端證照](tags/雲端證照)
+- [GitHub](tags/GitHub)
+
+> [!tip] 怎麼讀這個網站
+> 文章裡的連結可以直接滑過去預覽。每一頁右側的關係圖會顯示這篇和哪些文章互相引用；頁面最下方的「反向連結」列出所有提到這一頁的文章。
