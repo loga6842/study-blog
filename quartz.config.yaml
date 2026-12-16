@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: loga網工班學習筆記
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -21,23 +21,23 @@ configuration:
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
+        light: "#efe7fb"
+        lightgray: "#dcd0ef"
         gray: "#727272"
         darkgray: "#4e4e4e"
         dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
+        secondary: "#6a3fa0"
+        tertiary: "#9a6fd0"
+        highlight: rgba(106, 63, 160, 0.12)
         textHighlight: "#fff23688"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
+        light: "#1e1631"
+        lightgray: "#3b3054"
         gray: "#7f7f7f"
         darkgray: "#d4d4d4"
         dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
+        secondary: "#c4a8ee"
+        tertiary: "#a98bd8"
         highlight: rgba(143, 159, 169, 0.15)
         textHighlight: "#b3aa0288"
   links:
