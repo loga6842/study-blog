@@ -4,9 +4,12 @@
 
 // ===== 雙色主題：深紫側欄 × 淡紫內容，金色點綴 =====
 :root {
-  --plum: #2e1a47;
-  --gold: #d4af6a;
+  --plum: #5b3a85;
+  --gold: #e2be76;
   --content-bg: #f7f3fd;
+  // 圓體字（M+ 圓體），沒有的繁中字用電腦內建的黑體補
+  --headerFont: "M PLUS Rounded 1c", "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  --bodyFont: "M PLUS Rounded 1c", "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
 }
 :root[saved-theme="dark"] {
   --plum: #130b21;
@@ -22,14 +25,19 @@ body {
 .left.sidebar {
   --dark: #ffffff;
   --darkgray: #e9def8;
-  --gray: #b9a7d6;
-  --lightgray: #4a3366;
-  --light: #3a2459;
+  --gray: #d9cbee;
+  --lightgray: #7a5aa6;
+  --light: #6b4896;
   --secondary: var(--gold);
   --tertiary: #f0d79b;
   --highlight: rgba(212, 175, 106, 0.15);
   color: var(--darkgray);
   background-color: var(--plum);
+}
+
+.left.sidebar .page-title {
+  font-size: 1.6rem;
+  white-space: nowrap;
 }
 
 .left.sidebar .page-title a {

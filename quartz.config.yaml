@@ -15,8 +15,8 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Noto Sans TC
-      body: Noto Sans TC
+      header: M PLUS Rounded 1c
+      body: M PLUS Rounded 1c
       code: IBM Plex Mono
     colors:
       lightMode:
