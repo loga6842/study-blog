@@ -1,3 +1,81 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// ===== 雙色主題：深紫側欄 × 淡紫內容，金色點綴 =====
+:root {
+  --plum: #2e1a47;
+  --gold: #d4af6a;
+  --content-bg: #f7f3fd;
+}
+:root[saved-theme="dark"] {
+  --plum: #130b21;
+  --gold: #e0bf7d;
+  --content-bg: #1e1631;
+}
+
+body {
+  background-color: var(--content-bg);
+}
+
+// 側欄（手機版是頂端列）改成深底淺字
+.left.sidebar {
+  --dark: #ffffff;
+  --darkgray: #e9def8;
+  --gray: #b9a7d6;
+  --lightgray: #4a3366;
+  --light: #3a2459;
+  --secondary: var(--gold);
+  --tertiary: #f0d79b;
+  --highlight: rgba(212, 175, 106, 0.15);
+  color: var(--darkgray);
+  background-color: var(--plum);
+}
+
+.left.sidebar .page-title a {
+  color: #ffffff;
+  letter-spacing: 0.02em;
+}
+
+@media (min-width: 800px) {
+  body {
+    background: linear-gradient(to right, var(--plum) 0, var(--plum) 320px, var(--content-bg) 320px);
+    background-attachment: fixed;
+  }
+
+  .left.sidebar {
+    background-color: transparent;
+  }
+
+  .left.sidebar .page-title::after {
+    content: "";
+    display: block;
+    width: 3rem;
+    height: 3px;
+    margin-top: 0.6rem;
+    background: var(--gold);
+    border-radius: 2px;
+  }
+
+  .center {
+    box-sizing: border-box;
+    padding-left: 2.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+// 內容區的金色點綴
+article h2 {
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid var(--gold);
+  display: inline-block;
+}
+
+.page-header h1.article-title {
+  color: var(--secondary);
+}
+
+a.internal:hover,
+a.external:hover {
+  color: var(--gold);
+}
