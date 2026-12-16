@@ -3,7 +3,7 @@ title: SAA 和 ACE 差在哪：我的讀後筆記
 date: 2026-12-16
 description: 讀完〈雲端證照該考哪張？〉的整理：AWS SAA 和 Google Cloud ACE 各考什麼、該先考哪張。
 tags:
-  - 證照
+  - 雲端證照
   - AWS
   - GoogleCloud
 publish: true
